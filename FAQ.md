@@ -14,7 +14,7 @@
 ### 除了【3.7~3.11】以外的這三個分支【gh-pages、weblate、master】是用來做什麼的？
 
 
-- 3.X: build script [1] 會拉各個 branch 來 build 出翻譯過的頁面，印象中如果相同 string 任一版本有譯文就會在其他版本被複用 (有多版本則取用最新版)，所以只要對最新版本 branch (3.11) 翻譯就好
+- 3.X: [build script](https://github.com/python/docsbuild-scripts) 會拉各個 branch 來 build 出翻譯過的頁面，印象中如果相同 string 任一版本有譯文就會在其他版本被複用 (有多版本則取用最新版)，所以只要對最新版本 branch (3.11) 翻譯就好
 - master: 應該是歷史產物，我來追查一下，確定沒有用到我就把它刪掉
-- gh-pages: 我們現在會把 merge 進 3.11 branch 的翻譯內容 build 一份 serve 在 github page [2] 上（workflow 請見 [3]）
-- weblate: 是串接 weblate [4] 的實驗用 branch。project 目前貢獻方式是要透過 GitHub 上發 PR & review，但其實這對不熟悉 git/GitHub 但有翻譯能力的志工不友善，所以過去曾想要引入 Weblate 來作為另一個平台，但因為 Weblate 規定的 directory 格式與 python 翻譯 repo 相牴觸，且自動化流程的設計與開發難度較高，目前這項開發是處於 pending 狀態，等有餘裕再繼續處理。
+- gh-pages: 我們現在會把 merge 進 3.11 branch 的翻譯內容 build 一份 serve 在 [github page](https://python.github.io/python-docs-zh-tw) 上（workflow 請見[here](https://github.com/python/python-docs-zh-tw/blob/3.11/.github/workflows/deploy-gh-page.yml)）
+- weblate: 是串接 [weblate](https://weblate.org/) 的實驗用 branch。project 目前貢獻方式是要透過 GitHub 上發 PR & review，但其實這對不熟悉 git/GitHub 但有翻譯能力的志工不友善，所以過去曾想要引入 Weblate 來作為另一個平台，但因為 Weblate 規定的 directory 格式與 python 翻譯 repo 相牴觸，且自動化流程的設計與開發難度較高，目前這項開發是處於 pending 狀態，等有餘裕再繼續處理。
