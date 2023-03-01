@@ -1,4 +1,3 @@
-## FAQ
 
 ### 專案根目錄的 Makefile 是不是只能在【類 Unix】環境下使用？畢竟裡面使用的命令行工具有些在 Windows 平台下預設是沒有的。像是：msgcat、grep...等。
 
