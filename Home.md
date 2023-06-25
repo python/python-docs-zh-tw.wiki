@@ -1,6 +1,6 @@
 ## 簡介
 
-「Python 官方文件正體中文翻譯計畫」志工群為 [Python 文件翻譯工作組織](https://devguide.python.org/documentation/translating/)之一，致力於將 Python 官方英文文件翻譯為繁體中文版本。
+「Python 官方文件正體中文翻譯計畫」志工群為 [Python 文件翻譯工作組織](https://devguide.python.org/documentation/translating/)之一，致力於將 Python 官方英文文件翻譯為[繁體中文版本](https://docs.python.org/zh-tw/3/)。
 
 ## 志工組織
 
