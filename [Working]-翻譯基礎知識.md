@@ -67,7 +67,7 @@
       git checkout -b glossary upstream/3.12
     ```
 
-2. 接著就可以開始翻譯（翻譯時可參考 `翻譯守則`_），你可以手動開啟 Poedit 應用程式再選檔案或用以下指令請 Poedit 將檔案\
+2. 接著就可以開始翻譯（翻譯時可參考 [翻譯守則](https://github.com/python/python-docs-zh-tw#%E7%BF%BB%E8%AD%AF%E5%AE%88%E5%89%87) ），你可以手動開啟 Poedit 應用程式再選檔案或用以下指令請 Poedit 將檔案\
    打開，翻譯不同檔案時將 glossary 換成別的檔名） 
 
     ```bash
@@ -81,9 +81,8 @@
     ```
 
    如果你還沒有執行 [維護、預覽]() 的 clone CPython 的動作，此指令會自動幫你 clone CPython，\
-   並且會使用 Sphinx 幫你檢查 rST 語法錯誤，我們盡量保持沒有 warning \
-   的狀態，因此如果有出現 warning 的話請修復它。另外也記得檢查是否符合\
-   [翻譯守則]()
+   並且會使用 Sphinx 幫你檢查 rST 語法錯誤，我們盡量保持沒有 warning 的狀態，\
+   因此如果有出現 warning 的話請修復它。另外也記得檢查是否符合[翻譯守則](https://github.com/python/python-docs-zh-tw#%E7%BF%BB%E8%AD%AF%E5%AE%88%E5%89%87)
 
 4. 輸出的文件會被放置在你的本地端 CPython clone（見 `維護、預覽`_ 段落的圖示）\
    底下的 ``Doc/build/html``，切換到該目錄再使用 ``python3 -m http.server`` \
