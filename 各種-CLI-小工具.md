@@ -15,8 +15,6 @@ PO (portable object) 是乘載翻譯原文與譯文的常用檔案格式之一�
 - 專案連結：https://git.afpy.org/AFPy/potodo
 - 安裝方式：`pip install potodo`
 - 使用方式：
-
-
   - <details>
     <summary><code>potodo</code>（列出所有未完成檔案的字串數量與完成度）</summary>
 
@@ -44,7 +42,6 @@ PO (portable object) 是乘載翻譯原文與譯文的常用檔案格式之一�
     ...
     ```
     </details>
-
   - <details>
     <summary><code>potodo --only-fuzzy</code>（只列出 fuzzy entries 數量）</summary>
 
@@ -75,7 +72,6 @@ PO (portable object) 是乘載翻譯原文與譯文的常用檔案格式之一�
 - 專案連結：https://git.afpy.org/AFPy/pogrep
 - 安裝方式：`pip install pogrep`
 - 使用方式：
-
   - <details>
     <summary><code>pogrep --recursive {term}</code>（搜索包含某詞的現有譯文）</summary>
 
@@ -117,7 +113,6 @@ PO (portable object) 是乘載翻譯原文與譯文的常用檔案格式之一�
     ...
     ```
     </details>
-
 
 ## sphinx-lint
 
