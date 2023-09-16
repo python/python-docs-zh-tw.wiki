@@ -7,7 +7,7 @@ PO (portable object) 是乘載翻譯原文與譯文的常用檔案格式之一�
 - 安裝方式：`pip install powrap`
 - 使用方式：
   - `powrap {po path}`（為某份 PO 檔案做 formatting）
-  - `powrap {directory path}`（為 library 底下的所有 PO 檔案做 formatting）
+  - `powrap {directory path}`（為某目錄底下的所有 PO 檔案做 formatting）
 
 ## potodo
 
