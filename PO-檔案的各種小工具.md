@@ -1,4 +1,4 @@
-PO (portable object) 是乘載翻譯原文與譯文的常用檔案格式之一，以 PO 為基礎已經有各種工具被開發出來，這份文件會講解幾項常用 PO 工具的目的與用法
+PO (portable object) 是乘載翻譯原文與譯文的常用檔案格式之一，以 PO 為基礎已經有各種工具被開發出來，這份文件會講解幾項常用 PO 工具的目的與用法。
 
 ## powrap
 
@@ -77,7 +77,7 @@ PO (portable object) 是乘載翻譯原文與譯文的常用檔案格式之一�
 - 使用方式：
 
   - <details>
-    <summary><code>pogrep --recursive metadata</code>（搜索包含 `metadata` 的現有譯文）</summary>
+    <summary><code>pogrep --recursive {term}</code>（搜索包含某詞的現有譯文）</summary>
 
     ```
     > pogrep --recursive metadata
@@ -101,7 +101,7 @@ PO (portable object) 是乘載翻譯原文與譯文的常用檔案格式之一�
     </details>
 
   - <details>
-    <summary><code>pogrep --recursive --word-regexp "ABC[a-zA-Z]{4}"</code>（下 regex 搜索現有譯文）</summary>
+    <summary><code>pogrep --recursive --word-regexp {regex}</code>（下 regex 搜索現有譯文）</summary>
 
     ```
     > pogrep --recursive --word-regexp "ABC[a-zA-Z]{4}"
@@ -118,3 +118,27 @@ PO (portable object) 是乘載翻譯原文與譯文的常用檔案格式之一�
     ```
     </details>
 
+
+## sphinx-lint
+
+- 用途：sphinx 語法檢查
+- 專案連結：https://github.com/sphinx-contrib/sphinx-lint
+- 安裝方式：`pip install sphinx-lint`
+- 使用方式：
+  - <details>
+    <summary><code>sphinx-lint {directory path}</code>（檢查某資料夾底下所有 PO 檔）</summary>
+
+    ```
+    > sphinx-lint library 
+    library/ast.po:85: trailing whitespace (trailing-whitespace)
+    library/wsgiref.po:97: found an unbalanced inline literal markup. (unbalanced-inline-literals-delimiters)
+    ```
+    </details>
+  - <details>
+    <summary><code>sphinx-lint {file path}</code>（檢查單一份 PO 檔）</summary>
+
+    ```
+    > sphinx-lint library/ast.po
+    library/ast.po:85: trailing whitespace (trailing-whitespace)
+    ```
+    </details>
