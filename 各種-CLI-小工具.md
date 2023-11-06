@@ -7,6 +7,11 @@ PO (portable object) 是乘載翻譯原文與譯文的常用檔案格式之一�
 - 安裝方式：`pip install powrap`
 - 使用方式：
   - `powrap {po path}`（為某份 PO 檔案做 formatting）
+- 備註：我們有設定 powrap 的 pre-commit hook，只要用以下指令安裝後便會自動在每次 git commit 時自動檢查該 commit 改動並格式化
+   ```bash
+   pip install pre-commit
+   pre-commit install
+   ```
 
 ## potodo
 
